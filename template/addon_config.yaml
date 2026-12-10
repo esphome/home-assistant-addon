@@ -76,7 +76,7 @@ esphome-stable:
   directory: esphome
   name: ESPHome Device Builder
   panel_title: ESPHome Builder
-  version: "2026.11.2"  # STABLE
+  version: "2026.11.3"  # STABLE
   slug: esphome
   description: "Build your own smart home devices using ESPHome, no programming experience required"
   image: ghcr.io/esphome/esphome-hassio
