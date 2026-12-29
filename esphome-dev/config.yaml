@@ -28,6 +28,7 @@ backup_exclude:
 - '*/*/'
 init: false
 startup: services
+timeout: 120
 name: ESPHome Device Builder (dev)
 panel_title: ESPHome Builder (dev)
 version: 2027.1.0-dev20261229
