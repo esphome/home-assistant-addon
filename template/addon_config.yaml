@@ -37,7 +37,9 @@ base: &base
   init: false
   # Make sure dashboard is available for core
   startup: services
-
+  # Give slow hosts time to shut down cleanly before Supervisor kills the container
+  timeout: 120
+  
 esphome-dev:
   <<: *base
   directory: esphome-dev
